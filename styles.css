@@ -16,3 +16,6 @@ h1{letter-spacing:-.02em}
 h3,.large-copy{letter-spacing:-.01em}
 .positioning,.agents li{letter-spacing:0}
 body{letter-spacing:.005em}
+
+/* r7: mobile stacks every media group in one column */
+@media(max-width:639px){.pair,.support,.system>.pair,.trio{display:grid;grid-template-columns:1fr;gap:40px;max-width:none;align-items:start}.pair>.asset{display:block}.asset.portrait,.support .portrait,.system .portrait,.trio .portrait{max-width:280px;margin-inline:auto}.portrait img,.portrait video{max-width:100%}.trio>.asset:first-child{grid-column:auto}.asset.landscape{max-width:none}.system{gap:40px}.agents{max-width:none}.agents ul{margin-top:0}.asset figcaption{margin-top:12px}.playback{padding:4px 0;min-height:36px}.case{margin-bottom:80px}}
